@@ -1,9 +1,10 @@
 ## Paleta de Cores
  
 A paleta do **Lab Manager** foi definida para transmitir confiança e organização, combinando com o contexto de um laboratório de biologia universitário, e para garantir legibilidade e contraste adequados a todos os usuários, inclusive à persona com necessidades de acessibilidade. Todas as cores foram testadas quanto ao contraste (ver [Teste de contraste](#teste-de-contraste)).
- 
-<p align="center"><img src="imagens/paleta-de-cores.png" alt="Paleta de cores do Lab Manager" height="520" /></p>
-<p align="center"><em>Figura 1 — Paleta de cores do Lab Manager</em></p>
+
+<img height="640" alt="paleta-de-cores" src="https://github.com/user-attachments/assets/2a57f971-94de-4960-b287-db7e2bc38e40" />
+
+Figura 1 — Paleta de cores do Lab Manager</em></p>
 
 ### Cores principais
  
@@ -99,9 +100,9 @@ A tipografia do **Lab Manager** foi definida para atender a dois objetivos: **le
 ---
  
 ### Fonte primária: Poppins (títulos)
- 
-<p align="center"><img src="imagens/fonte-primaria-poppins.png" alt="Especímen da fonte Poppins" height="320" /></p>
-<p align="center"><em>Figura 2 — Fonte primária: Poppins</em></p>
+
+<img height="660" alt="fonte-primaria-poppins" src="https://github.com/user-attachments/assets/8ad489c9-24ed-4649-b91a-70334daa37ca" />
+Figura 2 — Fonte primária: Poppins</em></p>
 A Poppins é uma fonte sem serifa de construção geométrica, com formas abertas e regulares e vários pesos disponíveis.
  
 **Justificativa**
@@ -112,9 +113,9 @@ A Poppins é uma fonte sem serifa de construção geométrica, com formas aberta
 ---
  
 ### Fonte secundária: Inter (corpo de texto)
- 
-<p align="center"><img src="imagens/fonte-secundaria-inter.png" alt="Especímen da fonte Inter" height="320" /></p>
-<p align="center"><em>Figura 3 — Fonte secundária: Inter</em></p>
+
+<img height="660" alt="fonte-secundaria-inter" src="https://github.com/user-attachments/assets/84a5cb02-a3a3-44ac-97ba-90e584abe868" />
+Figura 3 — Fonte secundária: Inter</em></p>
 A Inter é uma fonte sem serifa desenhada especificamente para interfaces em tela.
  
 **Justificativa**
@@ -139,8 +140,8 @@ A escala segue a organização de papéis do [Material Design Typography](https:
 | Body Medium | Inter | Regular (400) | 14 / 20 px | Informações complementares (datas, local, observações) |
 | Label Large | Inter | SemiBold (600) | 14 / 20 px | Botões e rótulos de ação (ex.: "Confirmar agendamento") |
  
-<p align="center"><img src="imagens/hierarquia-tipografica.png" alt="Hierarquia tipográfica aplicada ao Lab Manager" height="380" /></p>
-<p align="center"><em>Figura 4 — Hierarquia tipográfica aplicada a uma tela do Lab Manager (exibida em escala ampliada)</em></p>
+
+Figura 4 — Hierarquia tipográfica aplicada a uma tela do Lab Manager (exibida em escala ampliada)</em></p>
 ---
  
 ### Boas práticas de legibilidade e acessibilidade
