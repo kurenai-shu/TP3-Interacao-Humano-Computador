@@ -1,3 +1,4 @@
+
 ## Paleta de Cores
  
 A paleta do **Lab Manager** foi definida para transmitir confiança e organização, combinando com o contexto de um laboratório de biologia universitário, e para garantir legibilidade e contraste adequados a todos os usuários, inclusive à persona com necessidades de acessibilidade. Todas as cores foram testadas quanto ao contraste (ver [Teste de contraste](#teste-de-contraste)).
@@ -140,6 +141,7 @@ A escala segue a organização de papéis do [Material Design Typography](https:
 | Body Medium | Inter | Regular (400) | 14 / 20 px | Informações complementares (datas, local, observações) |
 | Label Large | Inter | SemiBold (600) | 14 / 20 px | Botões e rótulos de ação (ex.: "Confirmar agendamento") |
  
+<img width="1000" height="700" alt="hierarquia-tipografica (1)" src="https://github.com/user-attachments/assets/213767a8-a280-4273-83d6-54837e482794" />
 
 Figura 4 — Hierarquia tipográfica aplicada a uma tela do Lab Manager (exibida em escala ampliada)</em></p>
 ---
