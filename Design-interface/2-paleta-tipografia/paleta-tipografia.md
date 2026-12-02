@@ -4,6 +4,7 @@ A paleta do **Lab Manager** foi definida para transmitir confiança e organizaç
  
 <p align="center"><img src="imagens/paleta-de-cores.png" alt="Paleta de cores do Lab Manager" height="520" /></p>
 <p align="center"><em>Figura 1 — Paleta de cores do Lab Manager</em></p>
+
 ### Cores principais
  
 | Cor | HEX | RGB | Significado | Propósito no sistema |
