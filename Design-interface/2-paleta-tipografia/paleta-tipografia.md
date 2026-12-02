@@ -32,7 +32,7 @@ A paleta do **Lab Manager** foi definida para transmitir confiança e organizaç
  
 ### Cores semânticas
  
-| Cor | HEX | RGB | Propósito no sistema |
+| Mensagem | HEX | RGB | Propósito no sistema |
 |-----|:---:|:---:|----------------------|
 | **Sucesso** | `#15803D` | 21, 128, 61 | Solicitação aprovada, material disponível, agendamento confirmado |
 | **Alerta** | `#B45309` | 180, 83, 9 | Estoque baixo, prazo de 48 horas próximo, pendência de reposição |
