@@ -1,6 +1,7 @@
 # TP3 – Interação Humano-Computador (IHC)
+# Lab Manager
+<img height="340" alt="Banner Profissional de Gestão Laboratorial" src="https://github.com/user-attachments/assets/76216478-f521-437b-9c9f-af283156924f" />
 
-<p align="center"><strong>Design de Interface</strong></p>
 
 **Instituição:** Universidade Federal do Amazonas (UFAM) – Instituto de Ciências Exatas e Tecnologia (ICET)  
 **Disciplina:** Interação Humano-Computador (IHC)  
@@ -19,13 +20,11 @@
 ---
 
 
-## 🔗 Links rápidos
+## Sumnários
 
-| Item | Link |
-|---|---|
-| 🎨 Protótipo interativo (Figma) | `[COLE O LINK DO PROTÓTIPO]` |
-| 🚀 Fluxo de onboarding (Figma) | `[COLE O LINK DO FLUXO DO TUTORIAL]` |
-| 📊 Slides da apresentação | `[COLE O LINK DOS SLIDES]` |
+
+Mural de Inspiração
+
 
 ---
 
