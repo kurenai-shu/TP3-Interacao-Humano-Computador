@@ -47,4 +47,19 @@ TP3-Interacao-Humano-Computador/
 ```
 
 ---
+# Termo de Uso da IA
+Os integrantes da equipe responsável pelo desenvolvimento do projeto Lab Manager, elaborado na disciplina de Interação Humano-Computador (IHC), declaram estar cientes e de acordo com a utilização da ferramenta de inteligência artificial ChatGPT como recurso de apoio à elaboração e organização da documentação do projeto.
 
+A ferramenta foi utilizada para auxiliar nas seguintes atividades:
+
+Organização e estruturação do repositório no GitHub;
+
+Formatação e padronização dos arquivos em Markdown;
+
+Organização das informações e dos conteúdos apresentados na documentação;
+
+Revisão textual, buscando maior clareza, coerência e legibilidade.
+
+A utilização da inteligência artificial teve caráter auxiliar, sendo os conteúdos revisados e validados pelos integrantes da equipe. As decisões relacionadas ao desenvolvimento do projeto permaneceram sob responsabilidade do grupo.
+
+Dessa forma, os integrantes declaram estar de acordo com o uso responsável, ético e transparente da inteligência artificial, assumindo a responsabilidade pelo conteúdo final apresentado no trabalho acadêmico.
