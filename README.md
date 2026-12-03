@@ -27,13 +27,13 @@ Também são considerados recursos de acessibilidade, como ampliação de textos
 
 ## Sumários
 
-
-- [1.Mural de Inspiração](https://github.com/kurenai-shu/TP3-Interacao-Humano-Computador/blob/main/Design-interface/1-mural-de-inspiracao/mural-de-inspiracao.md)
-- [2.Paleta Tipografia](https://github.com/kurenai-shu/TP3-Interacao-Humano-Computador/blob/main/Design-interface/2-paleta-tipografia/paleta-tipografia.md)
-- [3.Icones Ilustrativos](https://github.com/kurenai-shu/TP3-Interacao-Humano-Computador/blob/main/Design-interface/3-icones-ilustracoes/icones-ilustracoes.md)
-- [4.Design Final](https://github.com/kurenai-shu/TP3-Interacao-Humano-Computador/blob/main/Design-interface/4-design-final/design-final.md)
-- [5.Micro interações](https://github.com/kurenai-shu/TP3-Interacao-Humano-Computador/blob/main/Design-interface/5-microinteracoes/microinteracoes.md)
-- [6.Heurísticas ux](https://github.com/kurenai-shu/TP3-Interacao-Humano-Computador/blob/main/Design-interface/6-heuristicas-ux/heuristicas-ux.md)
+|[📂1.Mural de Inspiração](https://github.com/kurenai-shu/TP3-Interacao-Humano-Computador/blob/main/Design-interface/1-mural-de-inspiracao/mural-de-inspiracao.md)|
+|---|
+|[📂2.Paleta Tipografia](https://github.com/kurenai-shu/TP3-Interacao-Humano-Computador/blob/main/Design-interface/2-paleta-tipografia/paleta-tipografia.md)|
+| [📂3.Icones Ilustrativos](https://github.com/kurenai-shu/TP3-Interacao-Humano-Computador/blob/main/Design-interface/3-icones-ilustracoes/icones-ilustracoes.md)|
+|[📂4.Design Final](https://github.com/kurenai-shu/TP3-Interacao-Humano-Computador/blob/main/Design-interface/4-design-final/design-final.md)|
+|[📂5.Micro interações](https://github.com/kurenai-shu/TP3-Interacao-Humano-Computador/blob/main/Design-interface/5-microinteracoes/microinteracoes.md)|
+|[📂6.Heurísticas ux](https://github.com/kurenai-shu/TP3-Interacao-Humano-Computador/blob/main/Design-interface/6-heuristicas-ux/heuristicas-ux.md)|
 
 
 ## 📂 Estrutura do repositório
