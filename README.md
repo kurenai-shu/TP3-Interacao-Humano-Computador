@@ -25,7 +25,7 @@
 
 - [1.Mural de Inspiração](https://github.com/kurenai-shu/TP3-Interacao-Humano-Computador/blob/main/Design-interface/1-mural-de-inspiracao/mural-de-inspiracao.md)
 - [2.Paleta Tipografia](https://github.com/kurenai-shu/TP3-Interacao-Humano-Computador/blob/main/Design-interface/2-paleta-tipografia/paleta-tipografia.md)
-- [3.Icones Ilustrativos]()
+- [3.Icones Ilustrativos](https://github.com/kurenai-shu/TP3-Interacao-Humano-Computador/blob/main/Design-interface/3-icones-ilustracoes/icones-ilustracoes.md)
 - [4.Design Final]()
 - [5.Micro interações]()
 - [6.Heurísticas ux]()
