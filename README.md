@@ -23,7 +23,8 @@
 ## Sumnários
 
 
-Mural de Inspiração
+[Mural de Inspiração](https://github.com/kurenai-shu/TP3-Interacao-Humano-Computador/blob/main/Design-interface/1-mural-de-inspiracao/mural-de-inspiracao.md)
+
 
 
 ---
