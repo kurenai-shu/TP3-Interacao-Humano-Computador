@@ -57,7 +57,8 @@ professores e técnicos do laboratório.
 
 ### 2.3. Tela Inicial do Professor
 
-<img src="LINK_DA_IMAGEM" height="400" alt="Tela inicial do professor"/>
+<img width="231" height="512" alt="hub professor" src="https://github.com/user-attachments/assets/df48d579-6867-42e9-b6fd-5227403a7bff" />
+
 
 | Critério | Aplicação |
 |---|---|
