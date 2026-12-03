@@ -20,7 +20,7 @@
 ---
 
 
-## Sumnários
+## Sumários
 
 
 - [1.Mural de Inspiração](https://github.com/kurenai-shu/TP3-Interacao-Humano-Computador/blob/main/Design-interface/1-mural-de-inspiracao/mural-de-inspiracao.md)
@@ -30,19 +30,6 @@
 - [5.Micro interações]()
 - [6.Heurísticas ux]()
 
-
-
----
-
-## 📌 Sobre o trabalho
-
-Este repositório reúne o **design completo da interface** do aplicativo proposto pela equipe, com foco na **qualidade de uso**. O protótipo interativo representa não só o visual, mas também os principais fluxos de interação e as respostas do sistema, mostrando como o usuário realiza suas principais tarefas.
-
-O protótipo é coerente com os artefatos das etapas anteriores do projeto (HTAs, diagramas MoLIC e sketches).
-
-**Etapas:** 1. Identidade e Inspiração → 2. Direção Visual → 3. Prototipação Interativa → 4. Apresentação e Discussão
-
----
 
 ## 📂 Estrutura do repositório
 
