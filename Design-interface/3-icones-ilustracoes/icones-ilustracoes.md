@@ -50,3 +50,123 @@ A tipografia utilizada é sem serifa, com letras maiúsculas, traços fortes e a
 2. Esboços iniciais: combinação dos símbolos em uma composição que representasse a identidade do aplicativo.
 3. Conceito final: organização dos elementos, definição das cores e aplicação da tipografia para chegar ao logotipo apresentado.
 
+## 3. Ícones utilizados
+
+### 3.1. Acompanhar Agendamentos
+
+<img width="222" height="379" alt="acompanhar agendamentos" src="https://github.com/user-attachments/assets/0ace9f9e-ae49-430c-9ccc-064620f62016" />
+
+O ícone representa uma prancheta com marcações de
+verificação, simbolizando o acompanhamento e a conferência
+dos agendamentos realizados.
+
+**Intenção comunicativa:** indicar ao usuário que é possível
+consultar e acompanhar seus agendamentos.
+
+### 3.2. Agendar Laboratório
+
+<img width="430" height="169" alt="agendar laboratório" src="https://github.com/user-attachments/assets/44248874-2517-4fdd-afb8-7db417d456ce" />
+
+
+O ícone utiliza um calendário acompanhado de um lápis,
+representando a criação e o preenchimento de um novo
+agendamento.
+
+**Intenção comunicativa:** indicar ao usuário a possibilidade
+de realizar uma reserva do laboratório.
+
+### 3.3. Histórico de Requerimentos
+
+<img width="185" height="354" alt="histórico de requerimentos" src="https://github.com/user-attachments/assets/ca9e71b9-a032-496d-afc8-9400dc73a7ac" />
+
+
+O ícone apresenta um relógio acompanhado de uma seta
+circular, representando o retorno a informações e registros
+anteriores.
+
+**Intenção comunicativa:** permitir que o usuário reconheça
+a funcionalidade de consulta aos requerimentos anteriores.
+
+### 3.4. Controle de Estoque
+
+<img width="165" height="344" alt="controle de estoque" src="https://github.com/user-attachments/assets/56188f31-3bda-458c-9484-981d2b813bf9" />
+
+
+O ícone apresenta um carrinho transportando uma caixa,
+representando o armazenamento e a movimentação de materiais
+do laboratório.
+
+**Intenção comunicativa:** indicar a funcionalidade de
+gerenciamento e controle dos materiais disponíveis.
+
+## 4. Consistência Semântica
+
+A consistência semântica busca garantir que cada ícone
+mantenha o mesmo significado em todas as telas do sistema,
+evitando interpretações equivocadas.
+
+| Signo utilizado | Significado | Funcionalidade |
+|---|---|---|
+| Prancheta com marcações | Acompanhamento e conferência | Acompanhar agendamentos |
+| Calendário com lápis | Criação de reservas | Agendar laboratório |
+| Relógio com seta circular | Consulta a registros anteriores | Histórico de requerimentos |
+| Carrinho com caixa | Gerenciamento de materiais | Controle de estoque |
+
+A reutilização desses signos contribui para a aprendizagem
+da interface e torna a navegação mais previsível.
+
+## 5. Comunicabilidade
+
+Sob a perspectiva da comunicabilidade na Interação
+Humano-Computador (IHC), os ícones funcionam como signos
+que transmitem as intenções do projetista ao usuário.
+
+Foram escolhidos símbolos presentes no cotidiano, permitindo
+que o usuário associe seus significados às funcionalidades
+do sistema com maior facilidade.
+
+Além disso, a utilização de legendas textuais complementa
+a comunicação visual, reduzindo ambiguidades e auxiliando
+usuários que possuem dificuldades na interpretação de
+símbolos.
+
+## 6. Feedbacks Visuais
+
+Como complemento aos ícones de navegação, recomenda-se
+a utilização de signos para comunicar os resultados das
+ações realizadas pelo usuário.
+
+| Signo | Feedback comunicado |
+|---|---|
+| ✅ | Operação realizada com sucesso |
+| ⚠️ | Aviso ou necessidade de atenção |
+| ❌ | Erro ou operação não concluída |
+| ℹ️ | Informação complementar |
+| ⏳ | Operação em andamento ou pendente |
+
+Esses feedbacks devem ser acompanhados de mensagens
+textuais, evitando que a compreensão dependa exclusivamente
+de cores ou símbolos.
+
+## 7. Acessibilidade
+
+Para promover uma interface mais acessível, são consideradas
+as seguintes diretrizes:
+
+- Utilizar legendas textuais junto aos ícones;
+- Manter contraste adequado entre os elementos e o fundo;
+- Não depender exclusivamente das cores para transmitir
+  informações;
+- Utilizar tamanhos adequados para facilitar a identificação;
+- Manter os significados dos ícones consistentes;
+- Disponibilizar descrições alternativas quando necessário.
+
+## 8. Conclusão
+
+A escolha dos ícones do Lab Manager busca estabelecer uma
+comunicação clara entre o sistema e seus usuários. A
+padronização visual e semântica contribui para a usabilidade,
+a acessibilidade e a facilidade de navegação, permitindo
+que as funcionalidades sejam identificadas de maneira
+simples e intuitiva.
+
