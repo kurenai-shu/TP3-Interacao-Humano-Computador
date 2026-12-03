@@ -1,15 +1,4 @@
 # 🎨 Mural de Inspirações
-
-# Sumário
-- [1. Introdução](#1-introdução)
-- [2. Referências visuais](#2-referências-visuais)
-  - [2.1. Tela de Login](#21-tela-de-login)
-  - [2.2. Barra Lateral](#22-barra-lateral)
-  - [2.3. Tela Inicial](#23-tela-inicial)
-  - [2.4. Configurações de Acessibilidade](#24-configurações-de-acessibilidade)
-  - [2.5. Calendário](#25-calendário)
-- [3. Conceito Visual](#3-conceito-visual)
-
 ## 1. Introdução
 
 O mural de inspirações reúne referências visuais que orientam o desenvolvimento da interface do Lab Manager, buscando transmitir organização, simplicidade, acessibilidade e facilidade de navegação no gerenciamento das atividades laboratoriais.
