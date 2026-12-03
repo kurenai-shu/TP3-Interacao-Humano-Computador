@@ -18,6 +18,11 @@
 
 # Lab Manager
 <img height="340" alt="Banner Profissional de Gestão Laboratorial" src="https://github.com/user-attachments/assets/76216478-f521-437b-9c9f-af283156924f" />
+O Lab Manager é uma proposta de sistema para centralizar a solicitação de materiais e equipamentos, o agendamento de aulas práticas e o acompanhamento de pedidos no Laboratório de Biologia da UFAM.
+
+O projeto busca facilitar a rotina dos professores e da equipe técnica, reduzindo a dispersão de informações entre planilhas, e-mails e WhatsApp. A proposta considera a consulta de disponibilidade de materiais, o prazo mínimo de 48 horas para solicitações, as notificações, o controle de reposições e a consulta de informações dos responsáveis pelo laboratório.
+
+Também são considerados recursos de acessibilidade, como ampliação de textos, ajustes de contraste e navegação por teclado, visando à autonomia dos usuários.
 
 
 ## Sumários
